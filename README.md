@@ -49,3 +49,5 @@ that - later runs and later notebooks reuse the cache).
   neural network for object recognition is most brain-like? *bioRxiv*.
 - Fang, Y., Sun, Q., Wang, X., Huang, T., Wang, X., & Cao, Y. (2023). EVA-02: A visual
   representation for Neon Genesis. *arXiv*. https://doi.org/10.48550/arXiv.2303.11331
+
+The code in this repository was co-authored with Claude (Anthropic).
