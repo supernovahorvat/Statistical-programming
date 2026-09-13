@@ -1,10 +1,45 @@
 {
   "assembly": "dicarlo.Rajalingham2018.public",
-  "extraction_date_utc": "2026-09-05T12:19:08.477387+00:00",
+  "export_date_utc": "2026-09-10T10:31:21.722339+00:00",
+  "extraction_date_utc": null,
+  "feature_provenance": {
+    "origin": "legacy_cache_checked_on_8_images",
+    "extracted_at_utc": null,
+    "validated_against": {
+      "model_name": "eva02_base_patch14_448.mim_in22k_ft_in22k_in1k",
+      "weights_sha256": "3c30b6c269c55efecbaf1b53fe5b3e447e59730d66dfd8962fc1fab730a9fa8a",
+      "timm_version": "1.0.28",
+      "torch_version": "2.13.0+cu126",
+      "feature_dim": 768,
+      "data_config": {
+        "input_size": [
+          3,
+          448,
+          448
+        ],
+        "interpolation": "bicubic",
+        "mean": [
+          0.48145466,
+          0.4578275,
+          0.40821073
+        ],
+        "std": [
+          0.26862954,
+          0.26130258,
+          0.27577711
+        ],
+        "crop_pct": 1.0,
+        "crop_mode": "squash"
+      }
+    },
+    "features_sha256": "f480c70a3c6b18598e85853cdd488a5c85174210d0b21cb3f20068c493ce020e",
+    "last_validation_utc": "2026-09-10T10:31:20.928839+00:00",
+    "n_fresh_examples_checked": 8
+  },
   "model": {
     "variant": "eva02_base_patch14_448.mim_in22k_ft_in22k_in1k",
     "timm_version": "1.0.28",
-    "torch_version": "2.13.0+cpu",
+    "torch_version": "2.13.0+cu126",
     "python_version": "3.14.5",
     "input_resolution": "448x448",
     "input_channels": 3,
@@ -46,7 +81,7 @@
       "description": "correlation between per-image trial count and per-image human accuracy, across all 2160 images, computed before selecting the 240",
       "pearson_r": 0.003907377980274251,
       "spearman_r": 0.023095886335675837,
-      "result": "near-zero -- proceeded with top-10-per-category as specified"
+      "result": "descriptive association check; does not establish unbiased selection"
     }
   },
   "excluded_trials": [

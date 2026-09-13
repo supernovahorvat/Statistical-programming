@@ -5,3 +5,18 @@ scratchpad/
 __pycache__/
 *.pyc
 .ipynb_checkpoints/
+
+# NSD face/place project - separate from the statistical programming
+# coursework, staying local until we decide how to publish it (large
+# extracted activations + downloaded model weights don't belong on GitHub).
+NSD_activation_extraction.ipynb
+NSD_data_inspection.ipynb
+NSD_face_place_selection.ipynb
+activations/
+models/
+stimulus_subset/
+data/nsd_face_place_stimulus_subset.csv
+
+# 04_i2n_analysis.ipynb's raw figure output folder - duplicates of these
+# get promoted by hand into the tracked figures/ folder under final names.
+data/figures/
