@@ -44,9 +44,9 @@ that - later runs and later notebooks reuse the cache).
 - Rajalingham, R., Issa, E. B., Bashivan, P., Kar, K., Schmidt, K., & DiCarlo, J. J. (2018).
   Large-scale, high-resolution comparison of the core visual object recognition behavior
   of humans, monkeys, and state-of-the-art deep artificial neural networks. *Journal of
-  Neuroscience*, 38(33), 7255-7269.
+  Neuroscience*, 38(33), 7255-7269. https://doi.org/10.1523/jneurosci.0388-18.2018
 - Schrimpf, M., Kubilius, J., Hong, H., et al. (2018). Brain-Score: Which artificial
-  neural network for object recognition is most brain-like? *bioRxiv*.
+  neural network for object recognition is most brain-like? *bioRxiv*. https://doi.org/10.1101/407007
 - Fang, Y., Sun, Q., Wang, X., Huang, T., Wang, X., & Cao, Y. (2023). EVA-02: A visual
   representation for Neon Genesis. *arXiv*. https://doi.org/10.48550/arXiv.2303.11331
 
